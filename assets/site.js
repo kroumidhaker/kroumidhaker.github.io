@@ -1,6 +1,30 @@
 const publications = [
   {
     number: 1,
+    year: 2027,
+    tags: ["game-theory", "stochastic"],
+    title: "Stationary analysis of adaptive aspiration dynamics in graph-structured games",
+    meta: "Kroumi, D. Journal of Theoretical Biology 637, 112615. Published online in 2026; 2027 issue.",
+    link: "https://doi.org/10.1016/j.jtbi.2026.112615"
+  },
+  {
+    number: 2,
+    year: 2026,
+    tags: ["game-theory", "stochastic"],
+    title: "Phenotypic assortment and the evolution of cooperation in finite periodic phenotype spaces",
+    meta: "Kroumi, D. Physical Review E 114(5), 054406.",
+    link: "https://doi.org/10.1103/7pzd-gtdv"
+  },
+  {
+    number: 3,
+    year: 2026,
+    tags: ["game-theory"],
+    title: "Multiplayer games on regular graphs under aspiration-driven imitation: Fixation probabilities and the dilution principle",
+    meta: "Kroumi, D. Chaos, Solitons & Fractals 212, 118971.",
+    link: "https://doi.org/10.1016/j.chaos.2026.118971"
+  },
+  {
+    number: 4,
     year: 2025,
     tags: ["game-theory"],
     title: "Sensitivity-driven migration and the evolution of cooperation in multiplayer games on structured populations",
@@ -8,7 +32,7 @@ const publications = [
     link: "https://link.aps.org/doi/10.1103/6gmx-95w9"
   },
   {
-    number: 2,
+    number: 5,
     year: 2025,
     tags: ["game-theory"],
     title: "The role of selective extinction in promoting cooperation in a many demes model",
@@ -16,7 +40,7 @@ const publications = [
     link: "https://doi.org/10.1016/j.jtbi.2025.112212"
   },
   {
-    number: 3,
+    number: 6,
     year: 2025,
     tags: ["game-theory"],
     title: "Differential migration in a finite-island model and the evolution of cooperation",
@@ -24,7 +48,7 @@ const publications = [
     link: "https://doi.org/10.1103/qgdk-977g"
   },
   {
-    number: 4,
+    number: 7,
     year: 2024,
     tags: ["game-theory"],
     title: "Evolutionary game with stochastic payoffs in a finite island model",
@@ -32,15 +56,15 @@ const publications = [
     link: "https://www.aimsciences.org/article/doi/10.3934/jdg.2024006"
   },
   {
-    number: 5,
+    number: 8,
     year: 2024,
     tags: ["game-theory", "stochastic"],
-    title: "Stochastic viability in an island model with partial dispersal: Approximation by a diffusion process",
+    title: "Stochastic viability in an island model with partial dispersal: Approximation by a diffusion process in the limit of a large number of islands",
     meta: "Kroumi, D.; Lessard, S. Theoretical Population Biology 158, 170–184.",
     link: "https://doi.org/10.1016/j.tpb.2024.06.003"
   },
   {
-    number: 6,
+    number: 9,
     year: 2023,
     tags: ["stochastic"],
     title: "A graphical representation of the truncated moment of the solution of a nonlinear SPDE",
@@ -48,7 +72,7 @@ const publications = [
     link: "https://doi.org/10.28924/2291-8639-21-2023-132"
   },
   {
-    number: 7,
+    number: 10,
     year: 2023,
     tags: ["inequalities"],
     title: "Estimating the remainder of an alternating p-series using hypergeometric functions",
@@ -56,7 +80,7 @@ const publications = [
     link: "https://doi.org/10.7153/jmi-2023-17-36"
   },
   {
-    number: 8,
+    number: 11,
     year: 2023,
     tags: ["inequalities"],
     title: "Sharp estimate of the remainder of some alternating series",
@@ -64,7 +88,7 @@ const publications = [
     link: "https://doi.org/10.7153/mia-2023-26-07"
   },
   {
-    number: 9,
+    number: 12,
     year: 2022,
     tags: ["game-theory"],
     title: "Average abundancy of cooperation in multi-player games with random payoffs",
@@ -72,7 +96,7 @@ const publications = [
     link: "https://link.springer.com/article/10.1007/s00285-022-01789-1"
   },
   {
-    number: 10,
+    number: 13,
     year: 2022,
     tags: ["game-theory"],
     title: "Evolution of cooperation with respect to fixation probabilities in multi-player games with random payoffs",
@@ -80,7 +104,7 @@ const publications = [
     link: "https://doi.org/10.1016/j.tpb.2022.02.001"
   },
   {
-    number: 11,
+    number: 14,
     year: 2022,
     tags: ["words"],
     title: "On primitive words with non-primitive product",
@@ -88,7 +112,7 @@ const publications = [
     link: "https://doi.org/10.1051/ita/2022004"
   },
   {
-    number: 12,
+    number: 15,
     year: 2021,
     tags: ["game-theory"],
     title: "Effect of variability in payoffs on conditions for the evolution of cooperation in a small population",
@@ -96,7 +120,7 @@ const publications = [
     link: "https://link.springer.com/article/10.1007/s13235-021-00383-2"
   },
   {
-    number: 13,
+    number: 16,
     year: 2021,
     tags: ["game-theory"],
     title: "A game-theoretic approach to analyze interacting actors in GRL goal models",
@@ -104,7 +128,7 @@ const publications = [
     link: "https://link.springer.com/article/10.1007/s00766-021-00349-1"
   },
   {
-    number: 14,
+    number: 17,
     year: 2021,
     tags: ["game-theory"],
     title: "Aspiration can promote cooperation in well-mixed populations as in regular graphs",
@@ -112,7 +136,7 @@ const publications = [
     link: "https://link.springer.com/article/10.1007/s13235-020-00368-7"
   },
   {
-    number: 15,
+    number: 18,
     year: 2021,
     tags: ["game-theory"],
     title: "The effect of variability in payoffs on average abundance in two-player linear games under symmetric mutation",
@@ -120,15 +144,15 @@ const publications = [
     link: "https://doi.org/10.1016/j.jtbi.2020.110569"
   },
   {
-    number: 16,
+    number: 19,
     year: 2015,
     tags: ["game-theory"],
-    title: "Strong migration limit for games in structured populations",
+    title: "Strong migration limit for games in structured populations: Applications to dominance hierarchy and set structure",
     meta: "Kroumi, D.; Lessard, S. Games 6(3), 318–346.",
     link: "https://doi.org/10.3390/g6030318"
   },
   {
-    number: 17,
+    number: 20,
     year: 2015,
     tags: ["game-theory"],
     title: "Conditions for cooperation to be more abundant than defection in a hierarchically structured population",
@@ -136,7 +160,7 @@ const publications = [
     link: "https://link.springer.com/article/10.1007/s13235-014-0114-2"
   },
   {
-    number: 18,
+    number: 21,
     year: 2015,
     tags: ["game-theory"],
     title: "Evolution of cooperation in a multidimensional phenotype space",
@@ -306,6 +330,12 @@ function init() {
 
   const yearEl = qs("#currentYear");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  const publicationCount = qs("[data-publication-count]");
+  if (publicationCount) {
+    publicationCount.dataset.count = String(publications.length);
+    publicationCount.textContent = String(publications.length);
+  }
 
   initNavigation();
   initPublicationControls();

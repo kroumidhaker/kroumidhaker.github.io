@@ -28,7 +28,8 @@
 
     <nav class="site-nav" data-nav>
       <a href="#research">Research</a>
-      <a href="#publicationList">Publications</a>
+      <a href="#publications">Publications</a>
+      <a href="#preprints">Preprints</a>
       <a href="#teaching">Teaching</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -51,7 +52,7 @@
           <a class="button ghost" href="#publicationList">View Publications</a>
         </div>
         <dl class="hero-facts" aria-label="Research summary">
-          <div><dt data-count="18">18</dt><dd>publications</dd></div>
+          <div><dt data-publication-count data-count="21">21</dt><dd>journal articles</dd></div>
           <div><dt data-count="15">15</dt><dd>years of research</dd></div>
           <div><dt data-count="14">14</dt><dd>years of teaching</dd></div>
           <div class="visitor-stat">
@@ -109,31 +110,22 @@
 
       <ol class="news-list">
         <li class="news-item">
-          <time datetime="2025">2025</time>
+          <time datetime="2026-11-16">November 2026</time>
           <h3>New paper in <em>Physical Review E</em></h3>
-          <p>
-            &ldquo;Sensitivity-driven migration and the evolution of cooperation
-            in multiplayer games on structured populations.&rdquo;
-          </p>
-          <a class="news-link" href="https://doi.org/10.1103/PhysRevE.112.044306" rel="noopener">Open DOI</a>
+          <p>&ldquo;Phenotypic assortment and the evolution of cooperation in finite periodic phenotype spaces.&rdquo;</p>
+          <a class="news-link" href="https://doi.org/10.1103/7pzd-gtdv" rel="noopener">Open DOI</a>
         </li>
         <li class="news-item">
-          <time datetime="2025">2025</time>
-          <h3>New paper in <em>J. Theoretical Biology</em></h3>
-          <p>
-            &ldquo;The role of selective extinction in promoting cooperation
-            in a many demes model.&rdquo;
-          </p>
-          <a class="news-link" href="https://doi.org/10.1016/j.jtbi.2025.112212" rel="noopener">Open DOI</a>
+          <time datetime="2026-11">November 2026</time>
+          <h3>New paper in <em>Chaos, Solitons &amp; Fractals</em></h3>
+          <p>&ldquo;Multiplayer games on regular graphs under aspiration-driven imitation: Fixation probabilities and the dilution principle.&rdquo;</p>
+          <a class="news-link" href="https://doi.org/10.1016/j.chaos.2026.118971" rel="noopener">Open DOI</a>
         </li>
         <li class="news-item">
-          <time datetime="2025">2025</time>
-          <h3>New paper in <em>Physical Review E</em></h3>
-          <p>
-            &ldquo;Differential migration in a finite-island model and the
-            evolution of cooperation&rdquo; (with S. Lessard).
-          </p>
-          <a class="news-link" href="https://doi.org/10.1103/PhysRevE.111.064304" rel="noopener">Open DOI</a>
+          <time datetime="2026">Online in 2026</time>
+          <h3>New paper in <em>Journal of Theoretical Biology</em></h3>
+          <p>&ldquo;Stationary analysis of adaptive aspiration dynamics in graph-structured games.&rdquo; Assigned to the 2027 journal issue.</p>
+          <a class="news-link" href="https://doi.org/10.1016/j.jtbi.2026.112615" rel="noopener">Open DOI</a>
         </li>
       </ol>
     </section>
@@ -183,10 +175,10 @@
       <div class="section-heading wide">
         <div>
           <p class="section-kicker">Publications</p>
-          <h2>Selected publications by research area</h2>
+          <h2>Journal publications</h2>
         </div>
         <p>
-          A compact searchable list organized by research topics.
+          Journal articles listed by issue year, newest first. Search by title, journal, coauthor, or year, and filter by research area.
         </p>
       </div>
 
@@ -204,9 +196,33 @@
         </div>
       </div>
 
-      <div class="pub-status" id="publicationStatus" aria-live="polite">18 publications shown</div>
+      <div class="pub-status" id="publicationStatus" aria-live="polite">21 publications shown</div>
       <div class="publication-list" id="publicationList">
         <!-- Pre-rendered fallback; site.js enhances with search and filters -->
+        <article class="publication">
+          <time datetime="2027">2027</time>
+          <div>
+            <h3>Stationary analysis of adaptive aspiration dynamics in graph-structured games</h3>
+            <p>Kroumi, D. Journal of Theoretical Biology 637, 112615. Published online in 2026; 2027 issue.</p>
+            <a href="https://doi.org/10.1016/j.jtbi.2026.112615" rel="noopener">Open DOI</a>
+          </div>
+        </article>
+        <article class="publication">
+          <time datetime="2026">2026</time>
+          <div>
+            <h3>Phenotypic assortment and the evolution of cooperation in finite periodic phenotype spaces</h3>
+            <p>Kroumi, D. Physical Review E 114(5), 054406.</p>
+            <a href="https://doi.org/10.1103/7pzd-gtdv" rel="noopener">Open DOI</a>
+          </div>
+        </article>
+        <article class="publication">
+          <time datetime="2026">2026</time>
+          <div>
+            <h3>Multiplayer games on regular graphs under aspiration-driven imitation: Fixation probabilities and the dilution principle</h3>
+            <p>Kroumi, D. Chaos, Solitons &amp; Fractals 212, 118971.</p>
+            <a href="https://doi.org/10.1016/j.chaos.2026.118971" rel="noopener">Open DOI</a>
+          </div>
+        </article>
         <article class="publication">
           <time datetime="2025">2025</time>
           <div>
@@ -242,7 +258,7 @@
         <article class="publication">
           <time datetime="2024">2024</time>
           <div>
-            <h3>Stochastic viability in an island model with partial dispersal: Approximation by a diffusion process</h3>
+            <h3>Stochastic viability in an island model with partial dispersal: Approximation by a diffusion process in the limit of a large number of islands</h3>
             <p>Kroumi, D.; Lessard, S. Theoretical Population Biology 158, 170–184.</p>
             <a href="https://doi.org/10.1016/j.tpb.2024.06.003" rel="noopener">Open DOI</a>
           </div>
@@ -330,7 +346,7 @@
         <article class="publication">
           <time datetime="2015">2015</time>
           <div>
-            <h3>Strong migration limit for games in structured populations</h3>
+            <h3>Strong migration limit for games in structured populations: Applications to dominance hierarchy and set structure</h3>
             <p>Kroumi, D.; Lessard, S. Games 6(3), 318–346.</p>
             <a href="https://doi.org/10.3390/g6030318" rel="noopener">Open DOI</a>
           </div>
@@ -349,6 +365,38 @@
             <h3>Evolution of cooperation in a multidimensional phenotype space</h3>
             <p>Kroumi, D.; Lessard, S. Theoretical Population Biology 102, 60–75.</p>
             <a href="https://doi.org/10.1016/j.tpb.2015.03.007" rel="noopener">Open DOI</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Preprints -->
+    <section class="section publications preprints" id="preprints" aria-labelledby="preprints-title">
+      <div class="section-heading wide">
+        <div>
+          <p class="section-kicker">Preprints</p>
+          <h2 id="preprints-title">Preprints on arXiv</h2>
+        </div>
+        <p>
+          Publicly available manuscripts. Papers with journal versions are listed
+          in the publications section above.
+        </p>
+      </div>
+      <div class="publication-list" id="preprintList">
+        <article class="publication">
+          <time datetime="2026">2026</time>
+          <div>
+            <h3>The evolution of cooperation under imperfect phenotypic recognition</h3>
+            <p>Kroumi, D. arXiv:2607.27570. Preprint.</p>
+            <a href="https://arxiv.org/abs/2607.27570" rel="noopener">View on arXiv</a>
+          </div>
+        </article>
+        <article class="publication">
+          <time datetime="2024">2024</time>
+          <div>
+            <h3>On the boundedness of Gross&#39; solution to the planar Skorokhod embedding problem</h3>
+            <p>Boudabra, M.; Kroumi, D.; Smii, B. arXiv:2412.02913. Preprint.</p>
+            <a href="https://arxiv.org/abs/2412.02913" rel="noopener">View on arXiv</a>
           </div>
         </article>
       </div>
