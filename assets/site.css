@@ -186,7 +186,7 @@ img { max-width: 100%; display: block; }
 .research-map { width: min(1120px, 100%); margin-inline: auto; }
 .section-heading { margin-bottom: 28px; }
 .research-map {
-  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1px; border: 1px solid var(--line); border-radius: var(--radius);
   background: var(--line); overflow: hidden;
 }
